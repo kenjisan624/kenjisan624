@@ -1,52 +1,36 @@
+# Hi, I'm Kenji Nakanishi 👋
 
+**Software developer based in Boston, MA**
 
-### Hi 👋 I'm Kenji Nakanishi👋👋👋👋
-<p>Currently Working on my Bachelors in Software Development</p>
+I build web and mobile apps. At Boston College, I work as a Classroom Technology Specialist, helping faculty and students use technology across more than 200 classrooms. That work shapes how I design software. When someone is in a hurry, can they find what they need and take the next step?
 
+I earned my **B.A.S. in Computing Technology and Software Development** at Valencia College. Next, I’m preparing for an **M.S. in Data Science at Boston College**. I’m especially interested in how data and automation can help teams spot recurring problems.
 
+## Featured project · [Better Bite Orlando](https://github.com/kenjisan624/Better-Bite-Orlando-Showcase)
 
-School you attend: Valencia College 
-Favorite class so far: C++ programming 
-**Hometown: Orlando, Florida**
+Could someone find a nearby food pantry and figure out how to get there by bus? For our ten-person capstone, I worked on the web frontend, built a React Native companion, and coordinated beta testing.
 
-**1st computer owned: Samsung Laptop**
+[![Better Bite Orlando on desktop and mobile](https://raw.githubusercontent.com/kenjisan624/Better-Bite-Orlando-Showcase/main/assets/banner.png)](https://github.com/kenjisan624/Better-Bite-Orlando-Showcase)
 
-Contact info kenjinakanishi24@gmail.com /  kcoronado3@mail.valenciacollege.edu
-Favorite language:  Java, HTML, and CSS.
-Any other information that helps someone get to know you!: I really like doing new projects, while currently pursing my Bachelor degree in Computer Science, 
+One fix came directly from testing. People who found a location on the map still had to hunt for its card in the results. I added **View Full Details** to the map popup so they could check hours and directions right there.
 
-I  did study Robotics and Semiconductor technician program, In the long term. I would ike to work in tech industry to enhance our live with automation using AI. 
+[Explore the case study, screenshots, and architecture →](https://github.com/kenjisan624/Better-Bite-Orlando-Showcase)
 
+## More projects
 
-Please follow me on the following social media: 
+| Project | What I built | Tools |
+| --- | --- | --- |
+| [Marvel Rivals Data Management System](https://github.com/kenjisan624/Final-Project-CEN-3024C-Marvel-Rivals-DMS-) | A desktop app for editing hero records and generating PDF reports ranked by win rate. | Java, Swing, SQLite |
+| [FCLE Study App](https://github.com/kenjisan624/FCLE-app) | A mobile study app for students preparing for the Florida Civic Literacy Exam. | React Native, Expo |
+| [Link Ease](https://kenjisan624.github.io/Link-Ease/) | A personal website designed to share contact information with a tap of an NFC tag. | HTML, CSS |
 
+## Beyond the Code
 
-Kenji Nakanishi [Linkedin](https://www.linkedin.com/in/kenjinakanishi/)
+I’m interested in robotics and automation, and I share technology projects on **Tech with Ken**. Away from the keyboard, I listen to indie rock and play bass and guitar.
 
+## Connect with Me
 
-<img src="Images/shared image.png" alt="Linkedin" width="200px">
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/kenjinakanishi/)
+[![Tech with Ken on TikTok](https://img.shields.io/badge/TikTok-Tech%20with%20Ken-161616?style=for-the-badge&logo=tiktok&logoColor=white)](https://www.tiktok.com/@kenjinakanishi24)
 
-
-
-Tech with Ken [Tiktok](https://www.tiktok.com/@kenjinakanishi24)
-
-<img src="Images/media.jpeg" alt="Tech with Ken(Tiktok)" width="250">
-
-You can find my website & Resume here!
-
-[Website LinkEase](https://kenjisan624.github.io/Link-Ease/) 
-
-[Download my resume (PDF)](resume.pdf) 
-
-<!--
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Personal website](https://kenjisan624.github.io/Link-Ease/) · [Résumé (PDF)](https://github.com/kenjisan624/kenjisan624/blob/main/resume.pdf) · [Email](mailto:kenjinakanishi24@gmail.com)
