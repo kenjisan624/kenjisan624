@@ -2,7 +2,7 @@
 
 **Software developer based in Boston, MA**
 
-I build web and mobile apps. At Boston College, I work as a Classroom Technology Specialist, helping faculty and students use technology across more than 200 classrooms. That work shapes how I design software. When someone is in a hurry, can they find what they need and take the next step?
+I build web and mobile apps. At Boston College, I work as a Classroom Technology Specialist, helping faculty and students use technology across more than 200 classrooms. That work shapes how I design software. 
 
 I earned my **B.A.S. in Computing Technology and Software Development** at Valencia College. Next, I’m preparing for an **M.S. in Data Science at Boston College**. I’m especially interested in how data and automation can help teams spot recurring problems.
 
