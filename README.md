@@ -1,4 +1,4 @@
-# Hi, I'm Kenji Nakanishi 👋
+![Kenji A. Nakanishi — Software Development, Data Science, and Intelligent Automation](Kenji-Nakanishi-GitHub.png)
 
 **Software developer based in Boston, MA**
 
